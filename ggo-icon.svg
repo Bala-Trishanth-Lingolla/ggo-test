@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60">
+  <title>GGO</title>
+  <rect width="60" height="60" rx="18" fill="#20201E"/>
+  <g transform="translate(13 10) skewX(-10) scale(1.16)"><path id="g" fill="#D6F26B" d="M34 11H23.8C22.6 9 20.3 8 17.6 8C12.3 8 9.5 11.9 9.5 17.1C9.5 22.8 12.8 26 17.8 26C21.3 26 24 24.4 25 21.5H16L20 15H34.7V17C34.7 27 28 34 17.4 34C7.2 34 0 27.3 0 17S7.5 0 17.7 0C26.1 0 32 4.2 34 11Z"/></g>
+</svg>
